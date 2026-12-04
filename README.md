@@ -14,7 +14,7 @@
     <img src="https://img.shields.io/badge/Portal-MoHFW_NCD-0284c7?style=for-the-badge&logo=gov.uk&logoColor=white" alt="MoHFW Portal" />
   </a>
   <a href="https://chromewebstore.google.com/detail/ncd-screening-automation/hikocnlpnnjopbmgadfcghnpkikamhdl">
-    <img src="https://img.shields.io/badge/Chrome_Web_Store-v1.8.7-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Web Store" />
+    <img src="https://img.shields.io/badge/Chrome_Web_Store-v1.9.0-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Web Store" />
   </a>
 
   <br /><br />
